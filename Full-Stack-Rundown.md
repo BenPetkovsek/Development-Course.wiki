@@ -26,3 +26,13 @@ MySQL, PostgreSQL, MongoDB...etc
 
 # Client Vs. Server
 The terms "client" and "server" may not mean too much yet, but they are extremely important in understanding full-stack development. In the next section, we'll do a deep, deep dive into how the internet actually works, what clients and servers are, what a website actually is, and what developers really do.
+
+
+
+***
+
+# Exercises
+
+Go back to the [Final Project Preview](Final-Project-Preview) section
+
+
