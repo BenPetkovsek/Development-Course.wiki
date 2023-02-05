@@ -34,3 +34,6 @@ Remember that this is a long-term process. Even though this guide presents a con
 
 Keep in mind that every time you hit a wall and spend hours overcoming it, you didn't waste that time. You've just added a piece of knowledge to your inventory and can use it as a tool to tackle other problems as well, and over time you'll have all the tools you need to tackle any problem you face.
 
+# Small Disclaimer
+This guide will provide the fundamental knowledge of programming needed for any development, but the overall goal is to prepare the reader for a position as a front-end or back-end developer. This course will essentially teach full-stack development.
+
