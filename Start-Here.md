@@ -23,9 +23,17 @@ By the end of this course you will:
 # How to use this course
 * Follow the course in sequential order on the sidebar of the wiki.
 * Read everything, and when you have questions, write them down. 
-  * If they aren't answered in the course - **google them**. 
-* Complete all of the exercises.
-* ## Complete all of the exercises!
+  * If they aren't answered in the course - google them. 
+* **Complete all of the exercises.**
+* When you run into challenges, search for solutions yourself before asking for help.
+
+The most important part of that list is bolded - in order to become confident in programming you MUST do the practical work. Every exercise in this course is important, and you will likely learn more from completing an exercise than from the text that you read before it.
+
+# Before you start
+Remember that this is a long-term process. Even though this guide presents a concrete path you can follow, you'll do most of your learning in the long term by following your interests and working on projects and ideas you've come up with. If at any point during this course you come up with some idea, try to create it. Even if it doesn't work out you will have learned a lot from the process of trying.
+
+Keep in mind that every time you hit a wall and spend hours overcoming it, you didn't waste that time. You've just added a piece of knowledge to your inventory and can use it as a tool to tackle other problems as well, and over time you'll have all the tools you need to tackle any problem you face.
+
 
 
 
