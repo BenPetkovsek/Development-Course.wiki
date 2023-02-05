@@ -20,4 +20,10 @@ By the end of this course you will:
 * Implement a working website that utilizes a back-end server and communicates with a database.
 
 
+# How to use this course
+* Follow the course in sequential order on the sidebar of the wiki.
+* Read everything, and when you have questions, write them down. 
+** If they aren't answered in the course - **google them**. 
+
+
 
