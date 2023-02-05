@@ -22,12 +22,38 @@ In your network your router is referred to as the Gateway. You'll likely see tha
 
 At this point we can refine the definition of what the internet is: a huge collection of interconnected NETWORKS - your local area network is connected to the internet at one point, your router. Billions of other local area networks do the same thing and make up the internet.
 
-### More specific: ARP
+### :eyeglasses:More specific: ARP:eyeglasses:
 Actually, when you want to send any message in your network you send it to your router, not just internet messages. Your router has a local file saved which lists all of the IP addresses in your local network as well as other data (MAC/Physical address) which helps it communicate to the right device. It uses something called the Address Resolution Protocol (ARP) to find this information within your network so it can do it’s job.
+
+## Clarification: The Internet is NOT made up of websites
+**The internet isn’t made up of websites.** This is a _SUPER IMPORTANT DISTINCTION_ that you must learn, or things will get very confusing as you enter your career. The internet is a collection of connected computers which are all running programs on them. When you visit a website, you’re essentially accessing the ‘website’ program on that computer THROUGH the internet.
+
+When you want to join your friend’s minecraft server you’re accessing the ‘minecraft server’ program running on their computer through messages that are sent over the internet. Any computer can run any number of programs that are accessible through the internet. 
+
+There are built-in programs that come with almost every computer such as SSH (secure shell - allows you to login and control a computer remotely), FTP(file transfer protocol - self explanatory)…etc that can run at the same time as any other program.
+
+HTTP and HTTPS are programs which run on a computer and are able to handle specific types of messages in order to communicate and display webpages and related functions.
+
+## Ports
+Now that we know that a computer can run lots of different internet-connected programs at the same time, how do we actually differentiate between them? How do I specify that I want to send a message to my friend’s minecraft server program instead of their SSH program or http website they’re hosting all on the same computer?
+
+The answer is ports - you can think of a port as a doorway into a specific program running on your computer. All programs that run on your computer that want to communicate with ANY other computer or device must first open a port on your computer to communicate through.
+
+Your computer has 65535 available ports. The first 1000 ports are reserved by your operating system in order to run default services.
+
+Keep in mind that ports are important for ALL network communications, not just the internet. If you want to communicate with a program on a computer only within your local network, you must still communicate through ports.
+
+Another word for a program running on a port is a ‘service’ - ex. The default port for the HTTP service is 80. The default port for the https service is 443. The SSH service runs on port 22 by default.
+The default minecraft server service runs on port 25565
+
+When we want to communicate with another computer, the message must include the destination IP address AND the destination port on that device.
+
+### :eyeglasses:More Specific: Why 65535 ports?:eyeglasses:
+The protocol that handles network traffic allocates 16 bits to ports: 216 = 65536 (ports start at 0)
 
 ***
 
-# Exercises
+#  :anchor:Exercises:anchor:
 > 1) You can find the local IP address of your computer using the `ipconfig` command (in windows) in the command prompt. You can find the External IP address of your local network by visiting a website such as https://www.whatismyip.com/ .
 > Check the local IP address of your computer (and another computer if available), Then check your External IP address on both your computer and another device (such as your phone). Note that your local IP address will be different on both devices, but your External IP address will be the same.
 
