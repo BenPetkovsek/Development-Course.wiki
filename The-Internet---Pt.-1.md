@@ -46,7 +46,7 @@ Keep in mind that ports are important for ALL network communications, not just t
 Another word for a program running on a port is a ‘service’ - ex. The default port for the HTTP service is 80. The default port for the https service is 443. The SSH service runs on port 22 by default.
 The default minecraft server service runs on port 25565
 
-When we want to communicate with another computer, the message must include the destination IP address AND the destination port on that device.
+When we want to communicate with another computer, the message must include the destination IP address AND the destination port on that device. this is usually done in the format <IP>:<Port> ex. 127.0.0.1:80.
 
 ### :eyeglasses:More Specific: Why 65535 ports?:eyeglasses:
 The protocol that handles network traffic allocates 16 bits to ports: 216 = 65536 (ports start at 0)
@@ -58,3 +58,5 @@ The protocol that handles network traffic allocates 16 bits to ports: 216 = 6553
 > Check the local IP address of your computer (and another computer if available), Then check your External IP address on both your computer and another device (such as your phone). Note that your local IP address will be different on both devices, but your External IP address will be the same.
 
 > 2) You can actually read the contents of the router file - known as your router’s ARP Table - using the `arp -a` command in the windows command prompt. Do this and take a look at the table - the entries represent all of the devices on your local network.
+
+> 3) You can list all of the open ports on your computer by using the `netstat -aon` command in the windows command prompt. Use this command and take a look at all of the open ports (you can ignore entries marked as 'UDP'). Don't worry too much about any of the specifics, just get a sense of how many are open. If there are any open ports with a number below 1000, search for the number here: https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers and see which service is running on them (for example, port 445 is likely open).
