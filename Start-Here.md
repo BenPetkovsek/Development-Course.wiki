@@ -24,6 +24,8 @@ By the end of this course you will:
 * Follow the course in sequential order on the sidebar of the wiki.
 * Read everything, and when you have questions, write them down. 
   * If they aren't answered in the course - **google them**. 
+* Complete all of the exercises.
+* ## Complete all of the exercises!
 
 
 
